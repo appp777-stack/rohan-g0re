@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #0A0A0A;
+  --charcoal: #1A1A1A;
+  --graphite: #2D2D2D;
+  --slate: #525252;
+  --pewter: #737373;
+  --silver: #A3A3A3;
+  --mist: #D4D4D4;
+  --smoke: #E5E5E5;
+  --paper: #FAFAFA;
+  --white: #FFFFFF;
+}
+
+body {
+  background: var(--paper);
+  min-height: 100vh;
+}
